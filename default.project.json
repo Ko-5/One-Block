@@ -1,0 +1,44 @@
+{
+  "name": "OneBlock",
+  "tree": {
+    "$className": "DataModel",
+    "ServerScriptService": {
+      "src": {
+        "$className": "Folder",
+        "server": {
+          "$path": "src/server"
+        },
+        "shared": {
+          "$path": "src/shared"
+        }
+      },
+      "Packages": {
+        "$path": "Packages"
+      },
+      "ServerPackages": {
+        "$path": "ServerPackages"
+      }
+    },
+    "StarterPlayer": {
+      "StarterPlayerScripts": {
+        "src": {
+        "$className": "Folder",
+          "client": {
+            "$path": "src/client"
+          },
+          "shared": {
+            "$path": "src/shared"
+          }
+        },
+        "Packages": {
+          "$path": "Packages"
+        }
+      }
+    },
+    "Workspace": {
+      "$properties": {
+        "StreamingEnabled": true
+      }
+    }
+  }
+}

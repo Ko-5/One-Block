@@ -1,0 +1,5 @@
+std = "roblox"
+exclude = ["src/shared/Net/*", "Packages/*", "ServerPackages/*"]
+
+[lints]
+# Proibidos pelo CONFIG §3: wait()/spawn() legados já são avisos no std "roblox".

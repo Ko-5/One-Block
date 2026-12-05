@@ -1,0 +1,21 @@
+# Pacotes do Wally (recriados com `wally install`)
+Packages/
+ServerPackages/
+DevPackages/
+
+# Gerados localmente
+sourcemap.json
+roblox.toml
+roblox.yml
+selene-roblox-std/
+
+# Places de teste
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+
+# Editor / sistema
+.vscode/settings.json
+Thumbs.db
+.DS_Store

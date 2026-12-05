@@ -1,0 +1,35 @@
+-- Definição de TODOS os remotos do jogo (ARCHITECTURE §6).
+-- Gerado com: blink net/rede  (saída em src/shared/Net; não editar a saída à mão)
+-- Regra: nenhum remoto do tipo "ganhei"/"extraí"; nenhuma RemoteFunction.
+
+option ServerOutput = "../src/shared/Net/Server.luau"
+option ClientOutput = "../src/shared/Net/Client.luau"
+option TypesOutput = "../src/shared/Net/Types.luau"
+
+-- Configuração do jogador como o cliente a vê (S21). Só leitura no cliente.
+struct Config {
+	TremorTela: boolean,
+	Volume: u8,
+	EfeitosBaixos: boolean,
+}
+
+-- Cliente -> servidor: muda um ajuste (ARCHITECTURE §6.3, balde 2/s até 4).
+-- Chave vai como número (u8) de propósito: o Validate confere se o id existe,
+-- e o Valor vai como f64 para o Validate recusar NaN e infinito.
+event Ajuste {
+	From: Client,
+	Type: Reliable,
+	Call: SingleSync,
+	Data: struct {
+		Chave: u8,
+		Valor: f64,
+	},
+}
+
+-- Servidor -> dono: configuração atual (ao entrar e depois de cada ajuste aceito).
+event ConfigAtual {
+	From: Server,
+	Type: Reliable,
+	Call: SingleSync,
+	Data: Config,
+}
