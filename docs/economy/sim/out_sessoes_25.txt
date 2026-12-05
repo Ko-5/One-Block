@@ -1,0 +1,30 @@
+== Casual: 2 sessoes de 20 min/dia
+D1   rebirths=0 picareta= 6 extratores= 6 bioma=Doce     offline/dia=         193,719 online/dia=         106,204 off/on=1.82
+D2   rebirths=0 picareta= 7 extratores= 7 bioma=Cristal  offline/dia=         573,226 online/dia=         498,156 off/on=1.15
+D3   rebirths=0 picareta= 9 extratores= 8 bioma=Cristal  offline/dia=       2,404,447 online/dia=       1,391,857 off/on=1.73
+D5   rebirths=0 picareta=10 extratores= 9 bioma=Lava     offline/dia=       3,675,282 online/dia=       4,901,999 off/on=0.75
+D7   rebirths=0 picareta=11 extratores=10 bioma=Lava     offline/dia=      19,997,861 online/dia=      11,561,026 off/on=1.73
+D10  rebirths=0 picareta=13 extratores=12 bioma=Espaco   offline/dia=      10,112,485 online/dia=      44,258,171 off/on=0.23
+D14  rebirths=1 picareta=11 extratores= 9 bioma=Lava     offline/dia=      12,852,415 online/dia=      10,615,716 off/on=1.21
+D21  rebirths=2 picareta=10 extratores= 8 bioma=Lava     offline/dia=       5,686,771 online/dia=       4,286,133 off/on=1.33
+D30  rebirths=3 picareta=11 extratores= 9 bioma=Lava     offline/dia=      15,272,186 online/dia=      10,046,458 off/on=1.52
+== Engajado: 2 sessoes de 45 min/dia
+D1   rebirths=0 picareta= 8 extratores= 7 bioma=Cristal  offline/dia=         781,984 online/dia=         757,414 off/on=1.03
+D2   rebirths=0 picareta=10 extratores= 8 bioma=Lava     offline/dia=       6,683,294 online/dia=       4,634,105 off/on=1.44
+D3   rebirths=0 picareta=11 extratores= 9 bioma=Lava     offline/dia=       8,329,896 online/dia=      11,870,183 off/on=0.70
+D5   rebirths=0 picareta=13 extratores=12 bioma=Espaco   offline/dia=      69,107,664 online/dia=      50,046,383 off/on=1.38
+D7   rebirths=1 picareta= 9 extratores= 8 bioma=Cristal  offline/dia=       3,377,570 online/dia=       2,095,283 off/on=1.61
+D10  rebirths=1 picareta=13 extratores=12 bioma=Espaco   offline/dia=      85,375,745 online/dia=      85,023,539 off/on=1.00
+D14  rebirths=2 picareta=13 extratores=12 bioma=Espaco   offline/dia=     105,171,134 online/dia=      77,295,190 off/on=1.36
+D21  rebirths=3 picareta=13 extratores=12 bioma=Espaco   offline/dia=      59,632,040 online/dia=     155,353,366 off/on=0.38
+D30  rebirths=4 picareta=13 extratores=12 bioma=Espaco   offline/dia=      77,436,379 online/dia=     194,290,199 off/on=0.40
+== Dedicado: 3 sessoes de 60 min/dia
+D1   rebirths=0 picareta= 9 extratores= 8 bioma=Cristal  offline/dia=       2,859,578 online/dia=       3,817,617 off/on=0.75
+D2   rebirths=0 picareta=11 extratores=10 bioma=Lava     offline/dia=       9,997,849 online/dia=      23,228,721 off/on=0.43
+D3   rebirths=0 picareta=13 extratores=12 bioma=Espaco   offline/dia=      68,284,932 online/dia=      84,738,109 off/on=0.81
+D5   rebirths=1 picareta=11 extratores= 9 bioma=Lava     offline/dia=      12,000,434 online/dia=      19,897,061 off/on=0.60
+D7   rebirths=2 picareta= 9 extratores= 8 bioma=Cristal  offline/dia=      22,846,969 online/dia=     102,354,613 off/on=0.22
+D10  rebirths=3 picareta=12 extratores=11 bioma=Lava     offline/dia=      54,322,579 online/dia=      80,316,217 off/on=0.68
+D14  rebirths=4 picareta=13 extratores=12 bioma=Espaco   offline/dia=     107,586,929 online/dia=     367,709,539 off/on=0.29
+D21  rebirths=5 picareta=13 extratores=12 bioma=Espaco   offline/dia=      45,681,833 online/dia=     737,794,099 off/on=0.06
+D30  rebirths=6 picareta=13 extratores=12 bioma=Espaco   offline/dia=     156,139,853 online/dia=     526,283,847 off/on=0.30

@@ -1,0 +1,64 @@
+== MARCOS (mediana, p25-p75) ==
+E1             22 s  (15 s - 29 s)
+P2         1 min 00  (54 s - 1 min 10)
+E2         1 min 40  (1 min 32 - 1 min 46)
+terreno    2 min 18  (2 min 10 - 2 min 23)
+B1         3 min 17  (3 min 09 - 3 min 22)
+ponte      4 min 47  (4 min 36 - 4 min 52)
+E3         6 min 25  (6 min 16 - 6 min 34)
+E4         7 min 27  (7 min 21 - 7 min 31)
+P3         9 min 02  (8 min 31 - 9 min 27)
+B2        10 min 20  (10 min 07 - 10 min 53)
+B3        12 min 11  (11 min 49 - 12 min 35)
+P4        14 min 46  (14 min 37 - 16 min 06)
+B4        22 min 20  (21 min 09 - 23 min 16)
+P5        29 min 05  (27 min 34 - 30 min 26)
+expA      35 min 00  (33 min 52 - 37 min 11)
+E5        39 min 09  (38 min 27 - 40 min 17)
+B5        41 min 42  (39 min 59 - 43 min 15)
+P6        55 min 47  (54 min 14 - 58 min 49)
+E6           1 h 06  (1 h 05 - 1 h 09)
+B6           1 h 11  (1 h 10 - 1 h 13)
+P7           1 h 28  (1 h 26 - 1 h 31)
+B7           1 h 51  (1 h 50 - 1 h 53)
+E7           2 h 08  (2 h 05 - 2 h 10)
+P8           2 h 30  (2 h 27 - 2 h 33)
+B8           2 h 49  (2 h 47 - 2 h 52)
+E8           3 h 10  (3 h 06 - 3 h 12)
+P9           3 h 35  (3 h 28 - 3 h 40)
+B9           4 h 07  (3 h 58 - 4 h 10)
+expB         4 h 38  (4 h 28 - 4 h 41)
+P10          5 h 03  (4 h 54 - 5 h 06)
+E9           5 h 55  (5 h 46 - 5 h 58)
+B10          6 h 10  (6 h 02 - 6 h 14)
+P11          7 h 21  (7 h 14 - 7 h 27)
+E10          7 h 59  (7 h 53 - 8 h 04)
+B11          8 h 16  (8 h 09 - 8 h 20)
+P12          9 h 34  (9 h 29 - 9 h 40)
+E11         10 h 28  (10 h 21 - 10 h 35)
+B12         10 h 50  (10 h 43 - 10 h 57)
+E12         12 h 08  (12 h 02 - 12 h 15)
+P13         12 h 54  (12 h 44 - 12 h 57)
+B13         14 h 25  (14 h 14 - 14 h 29)
+P14         16 h 03  (15 h 53 - 16 h 10)
+B14         17 h 53  (17 h 42 - 17 h 59)
+P15         20 h 38  (20 h 25 - 20 h 41)
+== FAIXAS ==
+0-15 min   fonte=12,365 sumid=11,440 (sumid/fonte=0.93) renda=14/s saldo_fim=482
+15-90 min  fonte=461,125 sumid=456,350 (sumid/fonte=0.99) renda=102/s saldo_fim=14,083
+1h30-5h    fonte=8,922,272 sumid=7,623,000 (sumid/fonte=0.85) renda=708/s saldo_fim=1,213,817
+5h-12h     fonte=143,000,569 sumid=122,860,000 (sumid/fonte=0.86) renda=5,675/s saldo_fim=21,016,738
+12h-20h    fonte=1,013,928,861 sumid=922,000,000 (sumid/fonte=0.91) renda=35,206/s saldo_fim=113,848,286
+== GASTO POR CATEGORIA (ate P15/E12) ==
+picareta            328,647,440  25.8%
+dano                274,794,180  21.6%
+estrela_broca       263,894,580  20.7%
+estrela             197,188,410  15.5%
+broca               164,824,700  12.9%
+extrator             42,653,880   3.4%
+expB                    850,000   0.1%
+expA                      7,500   0.0%
+ponte                       600   0.0%
+terreno                     250   0.0%
+fontes: {'na_hora': 0.093, 'extracao': 0.9, 'venda_rapida': 0.008}
+perdidos: 0.058242066516137274
